@@ -1,0 +1,15 @@
+[book]
+title = "Using lmmol.com"
+description = "How to use lmmol.com — a cross-referenced, openly-browsable biomedical knowledge graph (proteins, clinical trials, diseases, genes, GO). Terms, data model, browse index, and search API."
+authors = ["lmctl-ai"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "rust"
+site-url = "/docs/"
+git-repository-url = "https://github.com/lmctl-ai/lmmol"
+edit-url-template = "https://github.com/lmctl-ai/lmmol/edit/main/{path}"
+
+[output.html.search]
+enable = true

@@ -1,0 +1,6 @@
+# mdBook build output
+/book
+
+# editor / OS
+.DS_Store
+*.swp
