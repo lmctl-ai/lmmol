@@ -5,6 +5,8 @@ built from open public data — proteins, clinical trials, diseases, genes, and 
 Ontology terms — that you can both **search** (semantically) and **browse** (as a
 complete, navigable index). This repository is the **user guide** (book) for that data.
 
+**Documentation:** [Quick reference](https://www.lmctl.com/tools/lmmol/) · [LLM skill](https://www.lmctl.com/tools/lmmol/skill.html) · [Guide](https://www.lmctl.com/tools/lmmol/guide.html) · [Reference](https://www.lmctl.com/tools/lmmol/reference.html)
+
 > This repo documents how to *use* lmmol.com's data. It does not cover how the data
 > is produced.
 
