@@ -7,6 +7,7 @@ lmmol is the user guide (an mdBook) for the lmmol.com biomedical knowledge graph
 ```repo-map
 repo: lmctl-ai/lmmol
 docs_for: lmctlhq/lmmol
+deploys: url:www.lmmol.com
 ```
 
 ## Start here
